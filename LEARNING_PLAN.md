@@ -9,6 +9,7 @@ A beginner-friendly website project: a tourist-attraction explorer with cards fo
 | 3 | Add attraction cards for places around the world | Complete |
 | 4 | Add simple click/filter interaction with JavaScript | Complete |
 | 5 | Review the file wiring and polish the experience | Complete |
+| 6 | Publish the finished website with GitHub | In Progress |
 
 ## Phase 1 tiny tasks
 - Create the home page file: `index.html`
@@ -33,3 +34,9 @@ A beginner-friendly website project: a tourist-attraction explorer with cards fo
 - Draw how the files work together
 - Test the site like a visitor
 - Fix small polish issues
+
+## Phase 6 tiny tasks
+- Create a local Git history
+- Connect this folder to the GitHub repository
+- Push the commit online
+- Turn on GitHub Pages and visit the live site
